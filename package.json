@@ -1,6 +1,6 @@
 {
   "name": "image-creator",
-  "version": "2026.12.6-build.1",
+  "version": "2026.12.6-build.2",
   "scripts": {
     "auth:ui": "npx google-artifactregistry-auth",
     "ng": "ng",
@@ -51,5 +51,5 @@
     "start-server-and-test": "^2.1.5",
     "typescript": "~5.6.2"
   },
-  "commit": "d4a9d21"
+  "commit": "a71c7aa"
 }
